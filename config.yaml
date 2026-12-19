@@ -21,3 +21,7 @@ mlflow:
 
 registry:
   max_rmse: 10      # quality gate: never promote a model worse than this
+monitoring:
+  months: ["2024-02", "2024-04", "2024-07", "2024-10", "2025-01"]
+  rmse_tolerance: 1.10     # alert if RMSE is more than 10% worse than at training time
+  psi_alert: 0.25          # alert if PSI is above this
