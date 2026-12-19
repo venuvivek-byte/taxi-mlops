@@ -1,0 +1,23 @@
+data:
+  train_month: "2024-01"
+  val_month: "2024-02"
+  min_duration: 1
+  max_duration: 60
+
+features:
+  categorical: ["PU_DO"]
+  numerical: ["trip_distance"]
+
+model:
+  type: linear_regression   # or: ridge
+  alpha: 1.0                # only used by ridge
+
+output:
+  model_dir: models
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: taxi-duration
+  model_name: taxi-duration-model
+
+registry:
+  max_rmse: 10      # quality gate: never promote a model worse than this

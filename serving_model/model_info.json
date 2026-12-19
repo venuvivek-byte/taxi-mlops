@@ -1,0 +1,11 @@
+{
+  "model_name": "taxi-duration-model",
+  "version": 1,
+  "rmse": "5.5056",
+  "categorical": [
+    "PU_DO"
+  ],
+  "numerical": [
+    "trip_distance"
+  ]
+}
